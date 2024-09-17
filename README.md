@@ -108,21 +108,21 @@ For deployment, we recommend using vLLM. You can enable the long-context capabil
 3. **Model Deployment**: Utilize vLLM to deploy your model. For instance, you can set up an openAI-like server using the command:
 
     ```bash
-    python -m vllm.entrypoints.openai.api_server --served-model-name Qwen2-7B-Instruct --model path/to/weights
+    python -m vllm.entrypoints.openai.api_server --served-model-name Qwen2.5-7B-Instruct --model path/to/weights
     ```
     Then you can access the Chat API by:
     ```bash
     curl http://localhost:8000/v1/chat/completions \
         -H "Content-Type: application/json" \
         -d '{
-        "model": "Qwen2-7B-Instruct",
+        "model": "Qwen2.5-7B-Instruct",
         "messages": [
             {"role": "system", "content": "You are a helpful assistant."},
             {"role": "user", "content": "Your Long Input Here."}
         ]
         }'
     ```
-    For further usage instructions of vLLM, please refer to our [Github](https://github.com/QwenLM/Qwen2).
+    For further usage instructions of vLLM, please refer to our [Github](https://github.com/QwenLM/Qwen2.5).
 **Note**: Presently, vLLM only supports static YARN, which means the scaling factor remains constant regardless of input length, **potentially impacting performance on shorter texts**. We advise adding the `rope_scaling` configuration only when processing long contexts is required.
 
 ## Evaultion & Performance
