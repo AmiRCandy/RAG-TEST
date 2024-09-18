@@ -9,7 +9,7 @@
   "hidden_size": 3584,
   "initializer_range": 0.02,
   "intermediate_size": 18944,
-  "max_position_embeddings": 131072,
+  "max_position_embeddings": 32768,
   "max_window_layers": 28,
   "model_type": "qwen2",
   "num_attention_heads": 28,
@@ -23,10 +23,5 @@
   "transformers_version": "4.43.1",
   "use_cache": true,
   "use_sliding_window": false,
-  "vocab_size": 152064,
-  "rope_scaling": {
-    "factor": 4.0,
-    "original_max_position_embeddings": 32768,
-    "type": "yarn"
-  }
+  "vocab_size": 152064
 }
