@@ -7,6 +7,7 @@ pipeline_tag: text-generation
 base_model: Qwen/Qwen2.5-7B
 tags:
 - chat
+library_name: transformers
 ---
 
 # Qwen2.5-7B-Instruct
